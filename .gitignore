@@ -1,0 +1,8 @@
+# реальные данные клиентов не коммитим
+07_cases/private/
+*.mp3
+*.m4a
+*.wav
+.env
+__pycache__/
+.DS_Store
